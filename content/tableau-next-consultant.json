@@ -1,0 +1,48 @@
+{
+  "name": "Tableau Next Consultant",
+  "summary": "Tableau Next setup, dashboards, agents and embedding.",
+  "guide": "https://help.salesforce.com/s/articleView?id=005387158&type=1",
+  "checked": "December 30, 2026",
+  "facts": {
+    "questions": 60,
+    "minutes": 105,
+    "passing": "65%",
+    "fee": "$200, $100 retake",
+    "version": "July 262.11"
+  },
+  "topics": [
+    {
+      "name": "Data Setup",
+      "weight": 20,
+      "focus": ""
+    },
+    {
+      "name": "Agentic Experiences",
+      "weight": 25,
+      "focus": ""
+    },
+    {
+      "name": "Embedding, Cross-Cloud, & Interoperability",
+      "weight": 20,
+      "focus": ""
+    },
+    {
+      "name": "Basic Setup & Admin",
+      "weight": 10,
+      "focus": ""
+    },
+    {
+      "name": "Visualizations & Dashboards",
+      "weight": 15,
+      "focus": ""
+    },
+    {
+      "name": "Managing Workspaces & Orgs",
+      "weight": 10,
+      "focus": ""
+    }
+  ],
+  "tips": [],
+  "resources": [],
+  "questions": []
+}

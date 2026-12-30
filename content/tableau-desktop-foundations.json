@@ -1,0 +1,204 @@
+{
+  "name": "Tableau Desktop Foundations",
+  "formerly": "Tableau Desktop Specialist",
+  "summary": "Entry-level Tableau Desktop exam. About 3 months of experience recommended.",
+  "guide": "https://help.salesforce.com/s/articleView?id=005298988&type=1",
+  "checked": "December 30, 2026",
+  "facts": {
+    "questions": 40,
+    "minutes": 70,
+    "passing": "48%",
+    "fee": "$75, free retake",
+    "version": "2022.3"
+  },
+  "topics": [
+    {
+      "name": "Connecting to and Preparing Data",
+      "weight": 23,
+      "focus": "Live connections vs. extracts. Relationships vs. joins vs. unions. Renaming fields, aliases, data types and default properties."
+    },
+    {
+      "name": "Exploring and Analyzing Data",
+      "weight": 37,
+      "focus": "The biggest section. Build every basic chart type, then groups, sets, hierarchies, filters, bins, parameters and quick table calculations."
+    },
+    {
+      "name": "Sharing Insights",
+      "weight": 25,
+      "focus": "Formatting, dashboard actions, device layouts, stories, and sharing or exporting workbooks."
+    },
+    {
+      "name": "Understanding Tableau Concepts",
+      "weight": 15,
+      "focus": "Dimensions vs. measures, discrete vs. continuous, and aggregation."
+    }
+  ],
+  "tips": [],
+  "resources": [
+    {
+      "label": "Official exam guide",
+      "url": "https://help.salesforce.com/s/articleView?id=005298988&type=1"
+    },
+    {
+      "label": "Tableau Desktop help",
+      "url": "https://help.tableau.com/current/pro/desktop/en-us/default.htm"
+    },
+    {
+      "label": "Tableau free training videos",
+      "url": "https://www.tableau.com/learn/training"
+    }
+  ],
+  "questions": [
+    {
+      "topic": 0,
+      "question": "Orders has one row per order line. Targets has one row per region per month. You need both tables in one data source, without sales or target values being duplicated. Which option works best?",
+      "options": [
+        "A union of Orders and Targets",
+        "A left join from Orders to Targets",
+        "A relationship between Orders and Targets",
+        "A cross-database inner join"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Relationships keep each table at its own level of detail and combine them based on the fields in the view. A join would repeat each target for every matching order line, and a union stacks rows from tables with similar columns.",
+      "source": "https://help.tableau.com/current/pro/desktop/en-us/relate_tables.htm"
+    },
+    {
+      "topic": 0,
+      "question": "You renamed fields, set default number formats and added calculated fields. Colleagues who can already reach the same database want to reuse that setup. You do not want to send them any worksheets or a copy of the data. Which file should you share?",
+      "options": [
+        ".twbx",
+        ".tds",
+        ".hyper",
+        ".tdsx"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "A .tds file saves the connection information and your changes to the data source, but not the data itself. A .tdsx also packages local data files and extracts, a .hyper file is an extract, and a .twbx is a packaged workbook with its sheets.",
+      "source": "https://help.tableau.com/current/pro/desktop/en-us/export_connection.htm"
+    },
+    {
+      "topic": 1,
+      "question": "A manager wants monthly Sales as bars and Profit Ratio as a line in the same chart. The two measures use very different scales. Which chart type fits?",
+      "options": [
+        "Combined axis chart",
+        "Stacked bar chart",
+        "Scatter plot",
+        "Dual axis chart"
+      ],
+      "answer": [
+        3
+      ],
+      "explanation": "A dual axis chart gives each measure its own axis and its own Marks card, so the scales and mark types can differ. A combined axis puts both measures on one shared scale, which would flatten Profit Ratio.",
+      "source": "https://help.tableau.com/current/pro/desktop/en-us/multiple_measures.htm"
+    },
+    {
+      "topic": 1,
+      "question": "A Product Type field contains \"Cell Phone\", \"Mobile\" and \"Smartphone\". You want them to appear as a single \"Phones\" member throughout the view. Which feature is the simplest fit?",
+      "options": [
+        "Create a group",
+        "Create a hierarchy",
+        "Create a set",
+        "Create a bin"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "A group combines several members of a dimension into one. A set splits members into in and out, a hierarchy arranges fields for drilling down, and bins divide values into equal ranges.",
+      "source": "https://help.tableau.com/current/pro/desktop/en-us/sortgroup_groups_creating.htm"
+    },
+    {
+      "topic": 1,
+      "question": "Which two statements about parameters are true?",
+      "options": [
+        "A parameter automatically filters every worksheet that uses the data source",
+        "A parameter holds one value at a time",
+        "A parameter can only contain a number",
+        "A parameter changes a view only when something uses it, such as a calculation, filter or reference line"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "A parameter is a single changeable value. It does nothing until a calculation, filter, reference line or similar feature refers to it. Parameters can also hold strings, dates and Boolean values.",
+      "source": "https://help.tableau.com/current/pro/desktop/en-us/parameters_create.htm"
+    },
+    {
+      "topic": 1,
+      "question": "You want to see how many order lines fall into each $100 range of Sales. Which step comes first?",
+      "options": [
+        "Add a reference line to Sales",
+        "Create bins from the Sales measure",
+        "Add a running total to Sales",
+        "Sort Sales in descending order"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Bins divide a measure into equal ranges. Placing those bins on Columns and a count on Rows gives you a histogram, which shows the distribution.",
+      "source": "https://help.tableau.com/current/pro/desktop/en-us/calculations_bins.htm"
+    },
+    {
+      "topic": 2,
+      "question": "A dashboard has a map and a bar chart. When someone clicks a state on the map, the bar chart should show data for only that state. Which action should you add?",
+      "options": [
+        "A highlight action",
+        "A URL action",
+        "A filter action that runs on select",
+        "A filter action that runs on hover"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "A filter action uses the marks chosen in one sheet to filter another, and running it on select means it responds to a click. A highlight action dims the other marks but does not remove them.",
+      "source": "https://help.tableau.com/current/pro/desktop/en-us/actions_filter.htm"
+    },
+    {
+      "topic": 2,
+      "question": "Your workbook has a live connection to a company database. A contractor has Tableau Desktop but cannot access that database, and needs to explore the workbook offline. Which option works?",
+      "options": [
+        "Create an extract, then save the workbook as a .twbx",
+        "Keep the live connection and save the workbook as a .twbx",
+        "Save the workbook as a .twb",
+        "Export the workbook to PowerPoint"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "A .twbx can carry an extract, so the contractor has the data and can still interact with it. Packaging a live database connection does not include the data. A .twb never does, and PowerPoint slides are static images.",
+      "source": "https://help.tableau.com/current/pro/desktop/en-us/save_savework_packagedworkbooks.htm"
+    },
+    {
+      "topic": 3,
+      "question": "Your data covers three full years. You build a monthly line chart and expect 36 points, but see only 12. Which cause is most likely?",
+      "options": [
+        "Sales is aggregated as an average",
+        "Order Date is a discrete month, so the same month from every year is combined",
+        "The data source is an extract",
+        "Order Date is a continuous month, so Tableau shows only the latest year"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "A discrete month is a date part: January means January from every year, so there are 12 headers. A continuous month is a date value, such as January 2025, and gives 36 points along an axis.",
+      "source": "https://help.tableau.com/current/pro/desktop/en-us/datafields_typesandroles.htm"
+    },
+    {
+      "topic": 3,
+      "question": "A view shows SUM(Sales) for each Region. You add Category to Rows, after Region. How do the Sales values change?",
+      "options": [
+        "They change from a sum to an average",
+        "They repeat for every category",
+        "They split into one sum for each combination of Region and Category",
+        "They become a dimension"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Dimensions set the level of detail. Adding one makes Tableau calculate the sum for each new combination, so the category values within a region add up to that region's earlier total.",
+      "source": "https://help.tableau.com/current/pro/desktop/en-us/calculations_aggregation.htm"
+    }
+  ]
+}

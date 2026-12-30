@@ -1,0 +1,49 @@
+{
+  "name": "Data 360 Consultant",
+  "formerly": "Data Cloud Consultant",
+  "summary": "Data 360 setup, ingestion, unification and activation.",
+  "guide": "https://help.salesforce.com/s/articleView?id=005298940&type=1",
+  "checked": "December 30, 2026",
+  "facts": {
+    "questions": 60,
+    "minutes": 105,
+    "passing": "70%",
+    "fee": "$200, $100 retake",
+    "version": "Spring '26"
+  },
+  "topics": [
+    {
+      "name": "Solution Positioning",
+      "weight": 14,
+      "focus": ""
+    },
+    {
+      "name": "Data 360 Setup and Administration",
+      "weight": 13,
+      "focus": ""
+    },
+    {
+      "name": "Data Source Connection and Ingestion",
+      "weight": 18,
+      "focus": ""
+    },
+    {
+      "name": "Harmonization and Unification",
+      "weight": 17,
+      "focus": ""
+    },
+    {
+      "name": "Data Enhancements, Sharing, and Analysis",
+      "weight": 18,
+      "focus": ""
+    },
+    {
+      "name": "Data Activations and Utilization",
+      "weight": 20,
+      "focus": ""
+    }
+  ],
+  "tips": [],
+  "resources": [],
+  "questions": []
+}

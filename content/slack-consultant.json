@@ -1,0 +1,53 @@
+{
+  "name": "Slack Consultant",
+  "summary": "Leading Slack implementations, from discovery to adoption.",
+  "guide": "https://help.salesforce.com/s/articleView?id=005298991&type=1",
+  "checked": "December 30, 2026",
+  "facts": {
+    "questions": 60,
+    "minutes": 90,
+    "passing": "67%",
+    "fee": "$200, $100 retake",
+    "version": "Summer '24"
+  },
+  "topics": [
+    {
+      "name": "Delivery and Migration",
+      "weight": 17,
+      "focus": ""
+    },
+    {
+      "name": "Discovery",
+      "weight": 10,
+      "focus": ""
+    },
+    {
+      "name": "Grid Design",
+      "weight": 15,
+      "focus": ""
+    },
+    {
+      "name": "Policies and Settings",
+      "weight": 22,
+      "focus": ""
+    },
+    {
+      "name": "Channel Strategy",
+      "weight": 10,
+      "focus": ""
+    },
+    {
+      "name": "Governance Structure (Owner and Admin Roles)",
+      "weight": 8,
+      "focus": ""
+    },
+    {
+      "name": "Learning and Enablement",
+      "weight": 18,
+      "focus": ""
+    }
+  ],
+  "tips": [],
+  "resources": [],
+  "questions": []
+}

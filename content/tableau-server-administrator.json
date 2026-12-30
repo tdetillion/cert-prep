@@ -1,0 +1,43 @@
+{
+  "name": "Tableau Server Administrator",
+  "summary": "Tableau Server on a single machine. About 6 months of experience recommended.",
+  "guide": "https://help.salesforce.com/s/articleView?id=005298998&type=1",
+  "checked": "December 30, 2026",
+  "facts": {
+    "questions": 50,
+    "minutes": 90,
+    "passing": "64%",
+    "fee": "$200, $100 retake",
+    "version": "2022.3"
+  },
+  "topics": [
+    {
+      "name": "Preparation",
+      "weight": 20,
+      "focus": ""
+    },
+    {
+      "name": "Install & Configure",
+      "weight": 26,
+      "focus": ""
+    },
+    {
+      "name": "Administration",
+      "weight": 36,
+      "focus": ""
+    },
+    {
+      "name": "Troubleshooting",
+      "weight": 12,
+      "focus": ""
+    },
+    {
+      "name": "Migration & Upgrade",
+      "weight": 6,
+      "focus": ""
+    }
+  ],
+  "tips": [],
+  "resources": [],
+  "questions": []
+}

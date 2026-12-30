@@ -1,0 +1,40 @@
+/* The look of the whole site is controlled here. Change a value, save, refresh. */
+
+/* Fonts: pick others at fonts.google.com, then change this link and the two names below. */
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;700&display=swap");
+
+:root {
+  --heading-font: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --body-font: "Barlow", Arial, sans-serif;
+
+  --card-width: 11.5rem;   /* size of the exam cards on the homepage */
+  --corner: 0;             /* 0 is square; try 4px for slightly soft */
+
+  --bg: #fbfcfb;           /* page */
+  --ink: #17231f;          /* text */
+  --soft: #52625c;         /* quieter text */
+  --line: #d5deda;         /* thin rules */
+  --tint: #eef3f0;         /* shaded areas */
+  --accent: #0b6b50;       /* links and buttons */
+  --on-accent: #ffffff;    /* text on the accent color */
+
+  /* topic bar, in order */
+  --bar1: #0b6b50; --bar2: #d99a2b; --bar3: #3f7fa8; --bar4: #93aaa1;
+}
+
+/* Each exam's color, used on its card and at the top of its page. */
+.tableau-desktop-foundations  { --exam: #f2c14e; --on-exam: #17231f; }
+.tableau-server-administrator { --exam: #2f6f8f; --on-exam: #ffffff; }
+.tableau-next-consultant      { --exam: #6a5aa8; --on-exam: #ffffff; }
+.data-360-consultant          { --exam: #8fcdb4; --on-exam: #17231f; }
+.slack-administrator          { --exam: #c03a4d; --on-exam: #ffffff; }
+.slack-consultant             { --exam: #e58a4e; --on-exam: #17231f; }
+
+/* Used when a visitor's device is set to dark mode. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111916; --ink: #e6eeea; --soft: #a2b3ab; --line: #2e3c36; --tint: #1a2521;
+    --accent: #6fd0ad; --on-accent: #0d1b16;
+    --bar1: #4fb793; --bar2: #e0ac4c; --bar3: #6aa9d1; --bar4: #62776e;
+  }
+}

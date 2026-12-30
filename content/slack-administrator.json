@@ -1,0 +1,48 @@
+{
+  "name": "Slack Administrator",
+  "summary": "Managing Slack workspaces and orgs at scale.",
+  "guide": "https://help.salesforce.com/s/articleView?id=005298990&type=1",
+  "checked": "December 30, 2026",
+  "facts": {
+    "questions": 60,
+    "minutes": 105,
+    "passing": "65%",
+    "fee": "$200, $100 retake",
+    "version": "Spring '26"
+  },
+  "topics": [
+    {
+      "name": "Fundamentals",
+      "weight": 18,
+      "focus": ""
+    },
+    {
+      "name": "User Lifecycle Management",
+      "weight": 13,
+      "focus": ""
+    },
+    {
+      "name": "Workspace and Org Management",
+      "weight": 17,
+      "focus": ""
+    },
+    {
+      "name": "App and AI Administration and Automations",
+      "weight": 20,
+      "focus": ""
+    },
+    {
+      "name": "Governance, Security and Compliance",
+      "weight": 22,
+      "focus": ""
+    },
+    {
+      "name": "Enabling Slack Success (Analytics and Adoption)",
+      "weight": 10,
+      "focus": ""
+    }
+  ],
+  "tips": [],
+  "resources": [],
+  "questions": []
+}
